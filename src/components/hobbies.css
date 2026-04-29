@@ -1,0 +1,13 @@
+.hobby-item {
+    padding: 5px;
+    margin: 2px 0;
+    border-radius: 4px;
+}
+
+.hobby-item.even {
+    background-color: lightblue;
+}
+
+.hobby-item.odd {
+    background-color: lightcoral;
+}
